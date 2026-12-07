@@ -1,9 +1,8 @@
-
 # ====================================
-# EECS 6320 - Skin Classifier Project
+# Fair-Skin-Classifier — .gitignore
 # ====================================
 
-# Dataset files
+# Dataset files & archives
 *.csv
 *.xlsx
 *.xls
@@ -11,8 +10,9 @@
 *.7z
 *.tar
 *.gz
+fitzpatrick17k_c_data/
 
-# Dermatology images
+# Raw dermatology images (keep README/report portfolio figures in assets/figures/)
 *.jpg
 *.jpeg
 *.png
@@ -20,8 +20,9 @@
 *.tif
 *.tiff
 *.webp
+!assets/figures/*.png
 
-# Trained models and checkpoints
+# Trained models and checkpoints (hosted externally on Google Drive)
 *.pth
 *.pt
 *.ckpt
@@ -51,7 +52,7 @@ __pycache__/
 venv/
 env/
 
-# Experiment outputs
+# Experiment outputs & logs
 outputs/
 checkpoints/
 wandb/
